@@ -9,6 +9,14 @@ const recipientEmail = process.env.CONTACT_RECIPIENT_EMAIL;
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// Escape user input before inserting it into the HTML email body
+const escapeHtml = (str = '') => String(str)
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;')
+  .replace(/'/g, '&#39;');
+
 export default async (req, res) => {
   // We only want to handle POST requests for this function
   if (req.method !== 'POST') {
@@ -16,7 +24,7 @@ export default async (req, res) => {
   }
 
   try {
-    const { name, email, message } = req.body;
+    const { name, email, subject, message } = req.body;
 
     // --- Stronger Server-Side Validation ---
     if (!name || !email || !message) {
@@ -37,14 +45,15 @@ export default async (req, res) => {
     const { data, error } = await resend.emails.send({
       from: 'Portfolio Contact <onboarding@resend.dev>',
       to: [recipientEmail],
-      subject: `New Message from ${name} via Portfolio`,
+      subject: `Portfolio: ${subject ? String(subject).slice(0, 120) : 'New message'} (from ${String(name).slice(0, 80)})`,
       reply_to: email,
       html: `
         <h2>New Contact Form Submission</h2>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
+        <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
+        <p><strong>Subject:</strong> ${escapeHtml(subject)}</p>
         <p><strong>Message:</strong></p>
-        <p>${message.replace(/\n/g, '<br>')}</p> 
+        <p>${escapeHtml(message).replace(/\n/g, '<br>')}</p>
       `,
     });
 
