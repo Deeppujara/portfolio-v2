@@ -1,0 +1,15 @@
+{
+  "name": "deep-pujara-portfolio",
+  "version": "2.2.0",
+  "description": "Professional portfolio for Deep Pujara - Ph.D. Researcher",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["portfolio", "deep-learning", "edge-ai", "phd-researcher"],
+  "author": "Deep Pujara",
+  "license": "MIT",
+  "dependencies": {
+    "resend": "^3.2.0"
+  }
+}

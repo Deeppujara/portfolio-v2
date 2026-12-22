@@ -6,10 +6,16 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["portfolio", "deep-learning", "edge-ai", "phd-researcher"],
+  "keywords": [
+    "portfolio",
+    "deep-learning",
+    "edge-ai",
+    "phd-researcher"
+  ],
   "author": "Deep Pujara",
   "license": "MIT",
   "dependencies": {
     "resend": "^3.2.0"
-  }
+  },
+  "type": "module"
 }

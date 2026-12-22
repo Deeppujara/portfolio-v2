@@ -1,11 +1,10 @@
 // File: /api/contact.js
 import { Resend } from 'resend';
 
-// This reads the RESEND_API_KEY from your Vercel settings. It is correct.
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-// This now uses the new, clearer variable name you created in Step 1.
-const recipientEmail = process.env.CONTACT_RECIPIENT_EMAIL;
+const recipientEmail = 'dpujara2738@gmail.com';
+const fromEmail = process.env.RESEND_FROM_EMAIL || 'Portfolio Contact <onboarding@resend.dev>';
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -34,16 +33,9 @@ export default async (req, res) => {
       return res.status(400).json({ error: 'Please provide a valid email address.' });
     }
     
-    // This is a critical check. If the variable is missing on Vercel, it will stop here.
-    if (!recipientEmail) {
-        console.error('CRITICAL ERROR: CONTACT_RECIPIENT_EMAIL is not configured in Vercel Environment Variables.');
-        // Don't expose server details to the user.
-        return res.status(500).json({ error: 'A server configuration error occurred.' });
-    }
-
     // --- Send Email via Resend ---
-    const { data, error } = await resend.emails.send({
-      from: 'Portfolio Contact <onboarding@resend.dev>',
+    const { error } = await resend.emails.send({
+      from: fromEmail,
       to: [recipientEmail],
       subject: `Portfolio: ${subject ? String(subject).slice(0, 120) : 'New message'} (from ${String(name).slice(0, 80)})`,
       reply_to: email,

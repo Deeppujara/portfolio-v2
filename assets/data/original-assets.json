@@ -1,0 +1,451 @@
+[
+  {
+    "path": "assets/AIMV 2025.pdf",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/AIMV%202025.pdf",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/DigitalMembershipCertificate-DeepPujara.pdf",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/DigitalMembershipCertificate-DeepPujara.pdf",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/FIE 2025.pdf",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/FIE%202025.pdf",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/HKN Membership.jpeg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/HKN%20Membership.jpeg",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/Renew 2023.jpeg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/Renew%202023.jpeg",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/Renew 2024.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/Renew%202024.jpg",
+    "uses": [
+      "attachment",
+      "image"
+    ]
+  },
+  {
+    "path": "assets/Solar Energy.pdf",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/Solar%20Energy.pdf",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/best paper award.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/best%20paper%20award.png",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/sih win.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/sih%20win.png",
+    "uses": [
+      "attachment"
+    ]
+  },
+  {
+    "path": "assets/web/Intel_logo.svg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/Intel_logo.svg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/arduino.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/arduino.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/asu.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/asu.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/azsec-2022.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/azsec-2022.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/best-paper-award.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/best-paper-award.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/confluence.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/confluence.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/cpp.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/cpp.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/crest.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/crest.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/git.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/git.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/grace_hopper.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/grace_hopper.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/hkn-induction.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/hkn-induction.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/hkn.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/hkn.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/ibm.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/ibm.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/ieee-access.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/ieee-access.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/ieee-fie.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/ieee-fie.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/ieee.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/ieee.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/jira.svg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/jira.svg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/latex.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/latex.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/matlab.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/matlab.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/matplotlib.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/matplotlib.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/nirma.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/nirma.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/numpy.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/numpy.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/onsemi_logo.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/onsemi_logo.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/pandas.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/pandas.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation-adani.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation-adani.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation-dl-class.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation-dl-class.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation-nirma.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation-nirma.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation0.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation0.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation1.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation1.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation10.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation10.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation11.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation11.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation12.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation12.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation13.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation13.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation14.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation14.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation16.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation16.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation2.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation2.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation4.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation4.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation5.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation5.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation7.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation7.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation8.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation8.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/presentation9.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/presentation9.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/profile.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/profile.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/python.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/python.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/pytorch.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/pytorch.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/renew-2023.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/renew-2023.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/scikit-learn.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/scikit-learn.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/sensip.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/sensip.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/sigma-xi-certificate.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/sigma-xi-certificate.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/sigma-xi.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/sigma-xi.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/sih-win.jpg",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/sih-win.jpg",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/simulink.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/simulink.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/skyworks.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/skyworks.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/solar-energy.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/solar-energy.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/tensorflow.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/tensorflow.png",
+    "uses": [
+      "image"
+    ]
+  },
+  {
+    "path": "assets/web/vscode.png",
+    "publishedUrl": "https://portfolio-v2-black-zeta.vercel.app/assets/web/vscode.png",
+    "uses": [
+      "image"
+    ]
+  }
+]
