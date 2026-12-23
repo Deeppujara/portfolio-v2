@@ -3,7 +3,7 @@ import { Resend } from 'resend';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-const recipientEmail = 'dpujara2738@gmail.com';
+const recipientEmail = 'deeppujara27@gmail.com';
 const fromEmail = process.env.RESEND_FROM_EMAIL || 'Portfolio Contact <onboarding@resend.dev>';
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

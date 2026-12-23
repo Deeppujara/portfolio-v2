@@ -7,10 +7,10 @@
 
 :root {
     color-scheme: light;
-    --bg: #f7f8f6; --bg-subtle: #edf0ed; --surface: #ffffff; --surface-2: #e9efeb;
+    --bg: #f6f1e7; --bg-subtle: #eee6d9; --surface: #fffdf8; --surface-2: #f0e8dc;
     --text: #1b2320; --text-2: #404e47; --text-3: #4e5953;
-    --border: #d6dcd7; --border-strong: #78857d;
-    --accent: #22564e; --accent-hover: #19453e; --accent-soft: #e2eee8;
+    --border: #ddd3c5; --border-strong: #82796e;
+    --accent: #22564e; --accent-hover: #19453e; --accent-soft: #eadfd0;
     --accent-text: #234f46; --button-ink: #ffffff;
     --warning: #8b3d21; --positive: #265841;
     --serif: Fraunces, Georgia, serif;
@@ -481,11 +481,11 @@ svg { display: inline-block; flex: 0 0 auto; width: 1.125rem; height: 1.125rem; 
     width: min(100%, 410px);
     min-width: 0;
     margin: 0;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    padding: 8px;
-    border-radius: var(--radius-lg);
-    box-shadow: 6px 6px 0 var(--surface-2);
+    background: transparent;
+    border: 0;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
 }
 .hero-portrait img {
     width: 100%;
@@ -493,7 +493,7 @@ svg { display: inline-block; flex: 0 0 auto; width: 1.125rem; height: 1.125rem; 
     aspect-ratio: 1;
     object-fit: cover;
     object-position: center;
-    border-radius: calc(var(--radius-lg) - 5px);
+    border-radius: 0;
 }
 
 .portrait-fallback { padding: 16px; font-size: .9rem; }
